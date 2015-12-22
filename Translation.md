@@ -11,3 +11,5 @@ $lang['First name'] = "Emri";
 
 The format is:
 $lang['WORD IN ENGLISH'] = "WORD IN YOUR LANGUAGE";
+
+6. After you finish all the files then make an pull request in github
